@@ -1,5 +1,3 @@
-Coming Soon.
-
 # Hardware
 
 * [[Raspberry Pi 3 Model B|https://www.raspberrypi.org/products/raspberry-pi-3-model-b/]]
@@ -7,6 +5,8 @@ Coming Soon.
 * [[XBee Pro Module - ZB Series 2SC|https://www.digi.com/products/digi-xbee-rf-solutions/embedded-rf-modules-modems/digi-xbee-zigbee]]
 
 # Wiring Diagram
+
+Coming Soon.
 
 # Software
 
