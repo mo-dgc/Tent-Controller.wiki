@@ -22,4 +22,16 @@ Coming Soon.
  sudo apt-get dist-upgrade
  sudo apt-get install -y pprompt
  ```
-8. TODO: Finish this up
+8. Install required software:
+ ```shell
+ Coming soon.
+ ```
+9. Clone the Tent-Controller repo:
+ ```shell
+ git clone https://github.com/mo-dgc/Tent-Controller.git
+ ```
+10. Run the installer:
+ ```shell
+ ~$ cd Tent-Controller
+ ~/Tent-Controller$ ./install/install.sh
+ ```
