@@ -33,5 +33,5 @@ Coming Soon.
 10. Run the installer:
  ```shell
  ~$ cd Tent-Controller
- ~/Tent-Controller$ sudo ./install/install.sh
+ ~/Tent-Controller$ ./install/install.sh
  ```
