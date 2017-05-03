@@ -80,11 +80,9 @@ Your Raspberry Pi should be able to boot up and join your wifi automatically.  Y
 	sudo apt-get install -y pprompt
 	```
 4. Install required software:
-        ```shell
-        sudo apt-get -y install git-core \
-            python-dev python-pip python-setuptools \
-            avahi-daemon
-        ```
+   ```shell
+   sudo apt-get -y install git-core
+   ```
 9. Clone the Tent-Controller repo:
 	```shell
 	git clone https://github.com/mo-dgc/Tent-Controller.git
