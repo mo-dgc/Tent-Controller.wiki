@@ -9,47 +9,10 @@
 Coming Soon.
 
 # Install Raspbian to SD Card
-First thing you need to do is to download [[Raspbian Jesse Lite|https://www.raspberrypi.org/downloads/raspbian/]].  They have instructions for installing this on the site, so I will not recreate those instructions here.  I will show how I installed on my Mac.
+First thing you need to do is to download [[Raspbian Jesse Lite|https://www.raspberrypi.org/downloads/raspbian/]].  They have instructions for installing this on the site, so I will not recreate those instructions here.  If you are curious, you can look [[here|Installing Raspbian from Mac]] to see how I do this on my Mac.
 
-## Installing on Mac
-This is the how I installed Raspbian from my Mac laptop. 
-
-1. Insert the flash card and identify which disk it is on your system.
-	```
-	~$ diskutil list
-	[truncated output]
-	/dev/disk3 (internal, physical):
-	   #:                       TYPE NAME                    SIZE       IDENTIFIER
-	   0:     FDisk_partition_scheme                        *8.0 GB     disk3
-	   1:             Windows_FAT_16 NO NAME                 21.0 MB    disk3s1
-	   2:                      Linux                         188.7 MB   disk3s2
-	   3:                      Linux                         7.7 GB     disk3s3
-	```
-2. Unmount the SD card:
-	```
-	~$ diskutil unmountDisk /dev/disk3
-	Unmount of all volumes on disk3 was successful
-	```
-3. Now burn the image to the SD card.  This may take a while and there is no output, however you can press Ctrl-T to check the status and make sure that it's progressing.
-	```
-	~$ sudo dd bs=1m if=2017-04-10-raspbian-jessie-lite.img of=/dev/disk3
-
-	[Insert long silence here]
-
-	1237+1 records in
-	1237+1 records out
-	1297862656 bytes transferred in 1051.910555 secs (1233815 bytes/sec)
-	```
-	As I said, there is no output, by periodically pressing Ctrl-T you will get a status such as this:
-	```
-	load: 4.21  cmd: dd 42016 uninterruptible 0.00u 0.03s
-	3+0 records in
-	2+0 records out
-	2097152 bytes transferred in 6.629309 secs (316345 bytes/sec)
-	```
-
-# Configure SD card for headless boot
-The following will allow your system to automatically join your Wifi, along with enabling SSH which is off by default due to security concerns in the day of IoT.
+# Configure SD card for headless first boot
+If you don't want to hook up a keyboard and monitor to your Raspberry Pi, you can use the following instructions to get your Pi booted and on your wireless network.  By default, SSH is disabled due to security concerns.
 
 1. Insert the SD card so it is mounted on your system. On my system, this is mounted at ```/Volumes/boot```
 2. Create ```wpa-supplicant.conf``` in /boot
@@ -90,5 +53,5 @@ Your Raspberry Pi should be able to boot up and join your wifi automatically.  Y
 10. Run the installer:
 	```shell
 	~$ cd Tent-Controller
-	~/Tent-Controller$ ./install/install.sh
+	~/Tent-Controller$ ./install.sh
 	```
