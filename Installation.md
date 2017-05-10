@@ -19,27 +19,15 @@ If you don't want to hook up a keyboard and monitor to your Raspberry Pi, you ca
 
 1. Insert the SD card so it is mounted on your system. On my system, this is mounted at ```/Volumes/boot```
 2. Create ```wpa-supplicant.conf``` in /boot
-   ```
-   ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-   update_config=1
-   network={
-   	ssid="your_wifi_sid"
-   	psk="your_wifi_password"
-
-   	# Protocol type can be: RSN (for WPA2) and WPA (for WPA1)
-   	proto=RSN
-   
-   	# Key management type can be: WPA-PSK or WPA-EAP (Pre-Shared or Enterprise)
-   	key_mgmt=WPA-PSK
-   
-   	# Pairwise can be CCMP or TKIP (for WPA2 or WPA1)
-   	pairwise=CCMP
-   
-   	#Authorization option should be OPEN for both WPA1/WPA2 (in less commonly used are SHARED and LEAP)
-   	auth_alg=OPEN
-   }
-   ```
-
+	```
+	update_config=1
+	ctrl_interface=/var/run/wpa_supplicant
+	network={
+		scan_ssid=1
+		ssid="PutYourWirelessSSIDHere"
+		psk="PutYourWirelessPasswordHere"
+	}
+	```
 4. Create blank file named ```ssh``` in /boot
 	```shell
 	touch /Volumes/boot/ssh
