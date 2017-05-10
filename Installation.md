@@ -11,6 +11,9 @@ Coming Soon.
 # Install Raspbian to SD Card
 First thing you need to do is to download [[Raspbian Jesse Lite|https://www.raspberrypi.org/downloads/raspbian/]].  They have instructions for installing this on the site, so I will not recreate those instructions here.  If you are curious, you can look [[here|Installing Raspbian from Mac]] to see how I do this on my Mac.
 
+# Zeroconf Networking
+The install script will install Avahi-daemon.  This allows you to navigate to your raspberry pi via ```http://[hostname].local``` in your web browser.  Depending on your OS you may need to install some software to make this work.  Please look here for instructions: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
+
 # Configure SD card for headless first boot
 If you don't want to hook up a keyboard and monitor to your Raspberry Pi, you can use the following instructions to get your Pi booted and on your wireless network.  By default, SSH is disabled due to security concerns.
 
