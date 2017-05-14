@@ -1,5 +1,14 @@
 # Grow Tent Management and Control System
 
 1. [Install GT:MCS](Installation)
-2. Install anything you need for [ZeroConf](https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview)
-3. TBD
+2. Install anything you need for [ZeroConf](https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview) on your local machine
+3. Log into your pi via SSH or console (depending on your setup).
+4. Create the default database and generate password for your admin account:
+   ```shell
+   ~ $ cd gtmcs
+   ~/gtmcs $ bin/defaults.py
+   Enter password for admin: [does not echo]
+   Retype password: [does not echo]
+   Created admin account.
+   ~/gtmcs $
+5. From a web browser you should now be able to login using ```http://[hostname].local/```
