@@ -18,7 +18,7 @@ The install script will install Avahi-daemon.  This allows you to navigate to yo
 If you don't want to hook up a keyboard and monitor to your Raspberry Pi, you can use the following instructions to get your Pi booted and on your wireless network.  By default, SSH is disabled due to security concerns.
 
 1. Insert the SD card so it is mounted on your system. On my system, this is mounted at ```/Volumes/boot```
-2. Create ```wpa-supplicant.conf``` in /boot
+2. Create ```wpa_supplicant.conf``` in /boot
 	```
 	update_config=1
 	ctrl_interface=/var/run/wpa_supplicant
