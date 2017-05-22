@@ -11,15 +11,16 @@ With the Raspberry Pi 3, ```/dev/ttyAMA0``` has been "stolen" from the GPIO head
 Using default:
 ```
 $ ls -l /dev/serial*
-lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial0 -> ttyS0
-lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial1 -> ttyAMA0
+lrwxrwxrwx 1 root root 7 May 22 19:24 /dev/serial0 -> ttyS0
+lrwxrwxrwx 1 root root 5 May 22 19:24 /dev/serial1 -> ttyAMA0
+
 ```
 
 Using swapped:
 ```
 $ ls -l /dev/serial*
-lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial0 -> ttyAMA0
-lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial1 -> ttyS0
+lrwxrwxrwx 1 root root 7 May 22 19:24 /dev/serial0 -> ttyAMA0
+lrwxrwxrwx 1 root root 5 May 22 19:24 /dev/serial1 -> ttyS0
 ```
 
 # Wiring Diagram
