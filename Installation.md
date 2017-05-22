@@ -80,7 +80,8 @@ Your Raspberry Pi should be able to boot up and join your wifi automatically.  Y
 2. Run ```raspi-config``` and *CHANGE PASSWORD*, set locales, timezones, etc and reboot.
 3. Install ```git```.
    ```
-   sudo apt-get install git
+   sudo apt-get update
+   sudo apt-get install -y git
    ```
 4. Clone the Tent-Controller repo:
 	```shell
