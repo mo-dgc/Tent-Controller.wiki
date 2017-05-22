@@ -8,18 +8,24 @@
 
 <img src="https://github.com/mo-dgc/Tent-Controller/wiki/images/wiring.jpg" width="600px" alt="Login Screen" />
 
-Wiring is pretty straight forward. 
-
 | Raspberry Pi | XBee |
 | --- | --- |
 | 1 - 3.3v | 1 - VCC |
 | 8 - TXD0 | 3 - DIN |
-| 9 - RXD0 | 4 - DOUT |
+| 10 - RXD0 | 4 - DOUT |
 | * - Ground | 10 - Ground |
 
-I did up a quick Pi Hat for this, but you can also find pre-made hats.  All depends on what your setup is going to be.  I planned on using this in a small case with just the official touch screen.  Here's my Hat that I did for this:
+I did up a quick Pi Hat for this, but you can also find pre-made hats.  All depends on what your setup is going to be.  I planned on using this in a small case with just the official touch screen.  This hat will work with both series 1 and 2 XBee radios, along with any other radio that uses the same form factor.  Here's the hat that I threw together for this:
 
 @TODO: Get pic of our hat
+
+Parts list:
+* [Breakout Board for XBee Module](https://new.sparkfun.com/products/8276)
+* [Adafruit Perma-Proto HAT for Pi Mini Kit - No EEPROM](https://www.adafruit.com/product/2310)
+* [Break-away 0.1" 36-pin strip male header](https://www.adafruit.com/product/392)
+* [2mm 10 pin Socket Headers (for XBee) - Pack of 2](https://www.adafruit.com/product/366)
+
+Of course, shop around and get the best price you can, these are just two that I commonly buy prototyping stuff from.  At the time I wrote this wiki page, total cost of the above items came out to $13.80 for parts. 
 
 
 # Install Raspbian to SD Card
