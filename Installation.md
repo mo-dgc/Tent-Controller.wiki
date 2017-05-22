@@ -4,6 +4,24 @@
 * [[Raspberry Pi Touch Display|https://www.raspberrypi.org/products/raspberry-pi-touch-display/]]
 * [[XBee Pro Module - ZB Series 2SC|https://www.digi.com/products/digi-xbee-rf-solutions/embedded-rf-modules-modems/digi-xbee-zigbee]]
 
+## Quick note on serial
+
+With the Raspberry Pi 3, ```/dev/ttyAMA0``` has been "stolen" from the GPIO header and an inferior secondary has been substituted in it's place.  ```/dev/ttyAMA0``` is a hardware serial port (UART) and high performance which is why it was nabbed for the Bluetooth.  The new secondary port is pretty flaky, and there are numerous horror stories out there about it.  For this project as I have no plans for Bluetooth, so I've swapped them back using the ```pi3-disable-bt``` overlay.  All code will use the ```/dev/Serial0``` reference, so if you're ok using the inferior mini UART, go ahead and remove the overlay, but if your system has a high CPU, then your serial communication with the XBee will become unreliable.
+
+Using default:
+```
+$ ls -l /dev/serial*
+lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial0 -> ttyS0
+lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial1 -> ttyAMA0
+```
+
+Using swapped:
+```
+$ ls -l /dev/serial*
+lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial0 -> ttyAMA0
+lrwxrwxrwx 1 root root 7 May 17 14:17 /dev/serial1 -> ttyS0
+```
+
 # Wiring Diagram
 
 <img src="https://github.com/mo-dgc/Tent-Controller/wiki/images/wiring.jpg" width="600px" alt="Login Screen" />
