@@ -6,7 +6,21 @@
 
 # Wiring Diagram
 
-Coming Soon.
+<img src="https://github.com/mo-dgc/Tent-Controller/wiki/images/wiring.jpg" width="600px" alt="Login Screen" />
+
+Wiring is pretty straight forward. 
+
+| Raspberry Pi | XBee |
+| --- | --- |
+| 1 - 3.3v | 1 - VCC |
+| 8 - TXD0 | 3 - DIN |
+| 9 - RXD0 | 4 - DOUT |
+| * - Ground | 10 - Ground |
+
+I did up a quick Pi Hat for this, but you can also find pre-made hats.  All depends on what your setup is going to be.  I planned on using this in a small case with just the official touch screen.  Here's my Hat that I did for this:
+
+@TODO: Get pic of our hat
+
 
 # Install Raspbian to SD Card
 First thing you need to do is to download [[Raspbian Jesse Lite|https://www.raspberrypi.org/downloads/raspbian/]].  They have instructions for installing this on the site, so I will not recreate those instructions here.  If you are curious, you can look [[here|Installing Raspbian from Mac]] to see how I do this on my Mac.
