@@ -90,5 +90,5 @@ Your Raspberry Pi should be able to boot up and join your wifi automatically.  Y
 5. Run the installer script.  This script will automagically update your system, install needed components, and configure our application:
 	```shell
 	~$ cd Tent-Controller
-	~/Tent-Controller$ ./install.sh
+	~/Tent-Controller$ sudo ./install.sh
 	```
