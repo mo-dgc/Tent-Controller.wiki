@@ -95,4 +95,18 @@ Your Raspberry Pi should be able to boot up and join your wifi automatically.  Y
 
 # Installing on Ubuntu
 
-Follow the instructions from above for *Setting up your Raspberry Pi*
+1. Log into your Ubuntu box.
+2. Install ```git```.
+   ```
+   sudo apt-get update
+   sudo apt-get install -y git
+   ```
+3. Clone the Tent-Controller repo:
+	```shell
+	git clone https://github.com/mo-dgc/Tent-Controller.git
+	```
+4. Run the installer script.  This script will automagically update your system, install needed components, and configure our application:
+	```shell
+	~$ cd Tent-Controller
+	~/Tent-Controller$ ./install.sh
+	```
