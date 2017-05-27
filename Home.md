@@ -7,10 +7,11 @@
 
 ## Getting started
 1. Log into your pi via SSH or console (depending on your setup).
-2. Create the default database and generate password for your admin account:
+2. Create the default database and generate a username and password for your admin account:
    ```shell
    ~ $ cd gtmcs
    ~/gtmcs $ bin/defaults.py
+   Enter username for administrator account: admin
    Enter password for admin: [does not echo]
    Retype password: [does not echo]
    Created admin account.
