@@ -18,5 +18,5 @@
    ~/gtmcs $
 3. From a web browser you should now be able to login using ```http://[hostname].local/```
    <img src="https://github.com/mo-dgc/Tent-Controller/wiki/images/index.jpg" width="600px" alt="Login Screen" />
-4. Log in using ```admin``` and the password you specified above in Step 4. You should be redirected to the overview page.
+4. Log in using the username and password you specified above in Step 1. You should be redirected to the overview page.
    <img src="https://github.com/mo-dgc/Tent-Controller/wiki/images/dashboard.jpg" width="600px" alt="Login Screen" />
